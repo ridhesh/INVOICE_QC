@@ -1,0 +1,9 @@
+[
+  {
+    "invoice_number": "CLI-DEMO-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "CLI Demo",
+    "buyer_name": "CLI Customer",
+    "gross_total": 1500.0
+  }
+]

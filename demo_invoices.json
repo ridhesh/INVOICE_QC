@@ -1,0 +1,33 @@
+[
+  {
+    "invoice_number": "DEMO-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "Demo Corporation",
+    "buyer_name": "Demo Customer Inc",
+    "currency": "USD",
+    "gross_total": 1500.0,
+    "net_total": 1350.0,
+    "tax_amount": 150.0,
+    "line_items": [
+      {
+        "description": "Software License",
+        "quantity": 1,
+        "unit_price": 1200.0,
+        "line_total": 1200.0
+      },
+      {
+        "description": "Support",
+        "quantity": 3,
+        "unit_price": 50.0,
+        "line_total": 150.0
+      }
+    ]
+  },
+  {
+    "invoice_number": "DEMO-002",
+    "invoice_date": "2024-02-20",
+    "seller_name": "Another Supplier",
+    "buyer_name": "Another Customer",
+    "gross_total": 850.75
+  }
+]

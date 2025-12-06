@@ -1,0 +1,25 @@
+INVOICE
+Invoice Number: INV-2024-001
+Date: 2024-01-15
+Due Date: 2024-02-15
+
+From: ACME Corporation
+123 Business Street
+New York, NY 10001
+Tax ID: 123-45-6789
+
+To: Tech Solutions Ltd
+456 Tech Avenue
+San Francisco, CA 94107
+
+Description              Quantity    Unit Price    Amount
+Software License         2           $500.00      $1,000.00
+Support Services         1           $500.00      $500.00
+Training Hours           10          $100.00      $1,000.00
+
+Subtotal: $2,500.00
+Tax (10%): $250.00
+Total: $2,750.00
+
+Payment Terms: Net 30
+Currency: USD

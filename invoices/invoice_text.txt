@@ -1,0 +1,8 @@
+INVOICE
+
+Invoice Number: INV-TEXT-001
+Date: 2024-01-15
+Seller: Test Company
+Buyer: Test Customer
+
+Total: $1234.56

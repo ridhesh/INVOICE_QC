@@ -1,0 +1,10 @@
+[
+  {
+    "invoice_number": "COMPLETE-TEST-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "Complete Test Company",
+    "buyer_name": "Complete Test Customer",
+    "gross_total": 1000.0,
+    "currency": "USD"
+  }
+]

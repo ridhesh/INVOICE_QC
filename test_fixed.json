@@ -1,0 +1,38 @@
+[
+  {
+    "invoice_number": "INV-TEXT-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "Test Company",
+    "buyer_name": "Test Customer",
+    "gross_total": 1234.56,
+    "net_total": 1111.104,
+    "tax_amount": 123.456,
+    "currency": "USD",
+    "source_file": "invoice_simple.pdf",
+    "extraction_confidence": 0.73
+  },
+  {
+    "invoice_number": "INV-TEXT-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "Test Company",
+    "buyer_name": "Test Customer",
+    "gross_total": 1234.56,
+    "net_total": 1111.104,
+    "tax_amount": 123.456,
+    "currency": "USD",
+    "source_file": "invoice_text.txt",
+    "extraction_confidence": 0.73
+  },
+  {
+    "invoice_number": "TEST-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "Test Company",
+    "buyer_name": "Test Customer",
+    "gross_total": 1000.0,
+    "net_total": 900.0,
+    "tax_amount": 100.0,
+    "currency": "USD",
+    "source_file": "test_simple.pdf",
+    "extraction_confidence": 0.73
+  }
+]

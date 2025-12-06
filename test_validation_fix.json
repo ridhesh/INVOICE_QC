@@ -1,0 +1,9 @@
+[
+  {
+    "invoice_number": "TEST-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "Test Company",
+    "buyer_name": "Test Customer",
+    "gross_total": 1000.0
+  }
+]

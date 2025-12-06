@@ -1,0 +1,16 @@
+# Core dependencies
+fastapi==0.103.2
+uvicorn[standard]==0.27.1
+pydantic==1.10.22
+python-multipart==0.0.20
+
+# PDF processing with compatible versions
+pdfplumber==0.10.3  # Older version compatible with Python 3.8
+pdfminer.six==20221105  # Compatible version
+Pillow==9.5.0
+
+# Optional: For creating test PDFs
+fpdf==1.7.2
+
+# For CLI
+click==8.1.7

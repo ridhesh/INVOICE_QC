@@ -1,0 +1,27 @@
+[
+    {
+      "invoice_number": "INV-2024-001",
+      "invoice_date": "2024-01-15",
+      "seller_name": "ACME Corporation",
+      "buyer_name": "Tech Solutions Ltd",
+      "currency": "USD",
+      "net_total": 1000.00,
+      "tax_amount": 100.00,
+      "gross_total": 1100.00,
+      "line_items": [
+        {
+          "description": "Software License",
+          "quantity": 2,
+          "unit_price": 500.00,
+          "line_total": 1000.00
+        }
+      ]
+    },
+    {
+      "invoice_number": "INV-2024-002",
+      "invoice_date": "2024-02-20",
+      "seller_name": "Global Suppliers",
+      "buyer_name": "Retail World",
+      "gross_total": 2450.75
+    }
+  ]

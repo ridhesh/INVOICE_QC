@@ -1,0 +1,27 @@
+{
+  "summary": {
+    "total_invoices": 2,
+    "valid_invoices": 2,
+    "invalid_invoices": 0,
+    "validation_rate": 1.0,
+    "average_confidence": 0,
+    "error_counts": {}
+  },
+  "results": [
+    {
+      "invoice_id": "DEMO-001",
+      "source_file": "unknown",
+      "is_valid": true,
+      "errors": [],
+      "extraction_confidence": 0
+    },
+    {
+      "invoice_id": "DEMO-002",
+      "source_file": "unknown",
+      "is_valid": true,
+      "errors": [],
+      "extraction_confidence": 0
+    }
+  ],
+  "timestamp": "2025-12-06T02:33:37.420586"
+}

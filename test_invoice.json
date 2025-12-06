@@ -1,0 +1,12 @@
+[
+  {
+    "invoice_number": "INV-2024-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "ACME Corporation",
+    "buyer_name": "Tech Solutions Ltd",
+    "currency": "USD",
+    "net_total": 1000.0,
+    "tax_amount": 100.0,
+    "gross_total": 1100.0
+  }
+]

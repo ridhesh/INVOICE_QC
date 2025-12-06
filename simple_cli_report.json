@@ -1,0 +1,15 @@
+{
+  "summary": {
+    "total_invoices": 1,
+    "valid_invoices": 1,
+    "invalid_invoices": 0,
+    "validation_rate": 1.0
+  },
+  "results": [
+    {
+      "invoice_id": "CLI-DEMO-001",
+      "is_valid": true,
+      "errors": []
+    }
+  ]
+}

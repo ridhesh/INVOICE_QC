@@ -1,0 +1,74 @@
+[
+  {
+    "invoice_number": "INV-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "ACME Corporation",
+    "buyer_name": "Tech Solutions Ltd",
+    "gross_total": 1500.0,
+    "net_total": 1350.0,
+    "tax_amount": 150.0,
+    "currency": "USD",
+    "source_file": "invoice_1.pdf",
+    "extraction_confidence": 0.74
+  },
+  {
+    "invoice_number": "INV-002",
+    "invoice_date": "2024-01-20",
+    "seller_name": "Global Suppliers Inc",
+    "buyer_name": "Retail World Corp",
+    "gross_total": 2450.75,
+    "net_total": 2205.675,
+    "tax_amount": 245.07500000000002,
+    "currency": "USD",
+    "source_file": "invoice_2.pdf",
+    "extraction_confidence": 0.74
+  },
+  {
+    "invoice_number": "INV-003",
+    "invoice_date": "2024-01-25",
+    "seller_name": "Office Supplies Company",
+    "buyer_name": "Business Solutions Inc",
+    "gross_total": 890.5,
+    "net_total": 801.45,
+    "tax_amount": 89.05000000000001,
+    "currency": "USD",
+    "source_file": "invoice_3.pdf",
+    "extraction_confidence": 0.74
+  },
+  {
+    "invoice_number": "INV-TEXT-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "Test Company",
+    "buyer_name": "Test Customer",
+    "gross_total": 1234.56,
+    "net_total": 1111.104,
+    "tax_amount": 123.456,
+    "currency": "USD",
+    "source_file": "invoice_simple.pdf",
+    "extraction_confidence": 0.73
+  },
+  {
+    "invoice_number": "INV-TEXT-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "Test Company",
+    "buyer_name": "Test Customer",
+    "gross_total": 1234.56,
+    "net_total": 1111.104,
+    "tax_amount": 123.456,
+    "currency": "USD",
+    "source_file": "invoice_text.txt",
+    "extraction_confidence": 0.73
+  },
+  {
+    "invoice_number": "TEST-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "Test Company",
+    "buyer_name": "Test Customer",
+    "gross_total": 1000.0,
+    "net_total": 900.0,
+    "tax_amount": 100.0,
+    "currency": "USD",
+    "source_file": "test_simple.pdf",
+    "extraction_confidence": 0.73
+  }
+]

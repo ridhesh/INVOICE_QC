@@ -1,0 +1,12 @@
+[
+  {
+    "invoice_number": "QUICK-TEST-001",
+    "invoice_date": "2024-01-15",
+    "seller_name": "Quick Test Co",
+    "buyer_name": "Quick Customer",
+    "currency": "USD",
+    "net_total": 900.0,
+    "tax_amount": 100.0,
+    "gross_total": 1000.0
+  }
+]

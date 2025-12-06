@@ -1,0 +1,60 @@
+{
+  "summary": {
+    "total_invoices": 6,
+    "valid_invoices": 5,
+    "invalid_invoices": 1,
+    "validation_rate": 0.8333333333333334,
+    "average_confidence": 0.73,
+    "error_counts": {
+      "duplicate_detected": 1,
+      "duplicate_detected: duplicate_invoice (INV-TEXT-001_Test Company_2024-01-15)": 1
+    }
+  },
+  "results": [
+    {
+      "invoice_id": "INV-001",
+      "source_file": "invoice_1.pdf",
+      "is_valid": true,
+      "errors": [],
+      "extraction_confidence": 0.74
+    },
+    {
+      "invoice_id": "INV-002",
+      "source_file": "invoice_2.pdf",
+      "is_valid": true,
+      "errors": [],
+      "extraction_confidence": 0.74
+    },
+    {
+      "invoice_id": "INV-003",
+      "source_file": "invoice_3.pdf",
+      "is_valid": true,
+      "errors": [],
+      "extraction_confidence": 0.74
+    },
+    {
+      "invoice_id": "INV-TEXT-001",
+      "source_file": "invoice_simple.pdf",
+      "is_valid": true,
+      "errors": [],
+      "extraction_confidence": 0.73
+    },
+    {
+      "invoice_id": "INV-TEXT-001",
+      "source_file": "invoice_text.txt",
+      "is_valid": false,
+      "errors": [
+        "duplicate_detected: duplicate_invoice (INV-TEXT-001_Test Company_2024-01-15)"
+      ],
+      "extraction_confidence": 0.73
+    },
+    {
+      "invoice_id": "TEST-001",
+      "source_file": "test_simple.pdf",
+      "is_valid": true,
+      "errors": [],
+      "extraction_confidence": 0.73
+    }
+  ],
+  "timestamp": "2025-12-06T21:02:00.324390"
+}

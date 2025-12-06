@@ -1,0 +1,23 @@
+BILL
+Invoice Number: BILL-001
+Date: 2024-03-01
+
+Vendor: Office Supplies Co
+456 Supply Street
+Chicago, IL 60601
+
+Customer: Business Solutions
+789 Enterprise Ave
+Chicago, IL 60602
+
+Product                Quantity    Rate      Amount
+Notepads               100         $2.50     $250.00
+Pens                   50          $1.20     $60.00
+Staples                10          $5.00     $50.00
+Print Paper            5           $30.00    $150.00
+
+Subtotal: $510.00
+Sales Tax (8%): $40.80
+Total Amount: $550.80
+
+Currency: USD

@@ -1,0 +1,20 @@
+{
+  "summary": {
+    "total_invoices": 1,
+    "valid_invoices": 1,
+    "invalid_invoices": 0,
+    "validation_rate": 1.0,
+    "average_confidence": 0,
+    "error_counts": {}
+  },
+  "results": [
+    {
+      "invoice_id": "INV-2024-001",
+      "source_file": "unknown",
+      "is_valid": true,
+      "errors": [],
+      "extraction_confidence": 0
+    }
+  ],
+  "timestamp": "2025-12-06T02:12:38.333120"
+}

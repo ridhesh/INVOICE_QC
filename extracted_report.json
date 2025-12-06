@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "total_invoices": 3,
+    "valid_invoices": 3,
+    "invalid_invoices": 0,
+    "validation_rate": 1.0
+  },
+  "results": [
+    {
+      "invoice_id": "INV-TEXT-001",
+      "is_valid": true,
+      "errors": []
+    },
+    {
+      "invoice_id": "INV-TEXT-001",
+      "is_valid": true,
+      "errors": []
+    },
+    {
+      "invoice_id": "TEST-001",
+      "is_valid": true,
+      "errors": []
+    }
+  ]
+}
